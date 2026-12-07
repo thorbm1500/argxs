@@ -1,0 +1,52 @@
+{
+	name: 'Moen',
+	href: 'https://moen.com',
+	tags: ["Kitchen & Bath"],
+	assets: [
+		{
+			type: 'logo',
+			default: {
+				theme: 'light',
+				path: 'moen-logo.svg',
+				date_added: '2026/12/07',
+                version: '0.9.3',
+				source: {
+					name: 'Moen',
+					href: 'https://moen.com'
+				}
+			},
+			dark: {
+				theme: 'dark',
+				path: 'moen-logo-dark.svg',
+				date_added: '2026/12/07',
+				version: '0.9.3',
+				source: {
+					name: 'Moen',
+					href: 'https://moen.com'
+				}
+			},
+			variable: [
+				{
+					theme: 'light',
+					path: 'moen-tagline.svg',
+					date_added: '2026/12/07',
+					version: '0.9.3',
+					source: {
+						name: 'Moen',
+						href: 'https://moen.com'
+					}
+				},
+				{
+					theme: 'dark',
+					path: 'moen-tagline-dark.svg',
+					date_added: '2026/12/07',
+					version: '0.9.3',
+					source: {
+						name: 'Moen',
+						href: 'https://moen.com'
+					}
+				}
+			]
+		}
+	]
+}
