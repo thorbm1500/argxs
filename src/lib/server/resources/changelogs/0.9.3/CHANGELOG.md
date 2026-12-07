@@ -7,3 +7,4 @@
 ### New Brand Resources
 - **x New Icons**
   - **[New]** Moen
+  - **[New]** Adlibris

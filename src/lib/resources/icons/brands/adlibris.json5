@@ -1,0 +1,19 @@
+{
+	name: 'Adlibris',
+	href: 'https://www.adlibris.com',
+	tags: ["Shopping"],
+	assets: [
+		{
+			type: 'logo',
+			default: {
+				path: 'adlibris-logo.svg',
+				date_added: '2026/12/7',
+                version: '0.9.3',
+				source: {
+					name: 'Adlibris',
+					href: 'https://www.adlibris.com'
+				}
+			}
+		}
+	]
+}
