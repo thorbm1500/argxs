@@ -8,7 +8,7 @@
 			default: {
 				theme: 'light',
 				path: 'moen-logo.svg',
-				date_added: '2026/12/07',
+				date_added: '2026/12/7',
                 version: '0.9.3',
 				source: {
 					name: 'Moen',
@@ -18,7 +18,7 @@
 			dark: {
 				theme: 'dark',
 				path: 'moen-logo-dark.svg',
-				date_added: '2026/12/07',
+				date_added: '2026/12/7',
 				version: '0.9.3',
 				source: {
 					name: 'Moen',
@@ -29,7 +29,7 @@
 				{
 					theme: 'light',
 					path: 'moen-tagline.svg',
-					date_added: '2026/12/07',
+					date_added: '2026/12/7',
 					version: '0.9.3',
 					source: {
 						name: 'Moen',
@@ -39,7 +39,7 @@
 				{
 					theme: 'dark',
 					path: 'moen-tagline-dark.svg',
-					date_added: '2026/12/07',
+					date_added: '2026/12/7',
 					version: '0.9.3',
 					source: {
 						name: 'Moen',
