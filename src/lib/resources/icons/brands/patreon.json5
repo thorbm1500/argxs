@@ -1,0 +1,53 @@
+{
+	name: 'Patreon',
+	href: 'https://www.patreon.com',
+	tags: ["Entertainment"],
+	assets: [
+		{
+			type: 'logo',
+			default: {
+				theme: 'light',
+				path: 'patreon-logo.svg',
+				date_added: '2026/12/8',
+                version: '0.9.3',
+				source: {
+					name: 'Patreon',
+					href: 'https://www.patreon.com'
+				}
+			},
+			dark: {
+				theme: 'dark',
+				path: 'patreon-logo-dark.svg',
+				date_added: '2026/12/8',
+				version: '0.9.3',
+				source: {
+					name: 'Patreon',
+					href: 'https://www.patreon.com'
+				}
+			}
+		},
+		{
+			type: 'icon',
+			default: {
+				theme: 'light',
+				path: 'patreon-icon.svg',
+				date_added: '2026/12/8',
+				version: '0.9.3',
+				source: {
+					name: 'Patreon',
+					href: 'https://www.patreon.com'
+				}
+			},
+			dark: {
+				theme: 'dark',
+				path: 'patreon-icon-dark.svg',
+				date_added: '2026/12/8',
+				version: '0.9.3',
+				source: {
+					name: 'Patreon',
+					href: 'https://www.patreon.com'
+				}
+			}
+		}
+	]
+}
