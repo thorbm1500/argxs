@@ -1,0 +1,51 @@
+{
+    name: 'LinkedIn',
+    href: 'https://www.linkedin.com',
+    tags: ["Social Media","Enterprise"],
+    assets: [
+        {
+            type: 'icon',
+            default: {
+                path: 'linkedin-icon.svg',
+                date_added: '2026/4/24',
+                last_modified: "2026-12-08T20:00+02:00",
+                version: '0.2.11'
+            },
+            dark: {
+                theme: 'dark',
+                path: 'linkedin-icon-dark.svg',
+                date_added: '2026/12/8',
+                version: '0.9.3'
+            },
+            variable: [
+                {
+                    path: 'linkedin-alt-icon.svg',
+                    date_added: '2026/12/8',
+                    version: '0.9.3'
+                }
+            ]
+        },
+        {
+            type: 'logo',
+            default: {
+                path: 'linkedin-logo.svg',
+                date_added: '2026/4/24',
+                last_modified: "2026-12-08T20:00+02:00",
+                version: '0.2.11'
+            },
+            dark: {
+                theme: 'dark',
+                path: 'linkedin-logo-dark.svg',
+                date_added: '2026/12/8',
+                version: '0.9.3'
+            },
+            variable: [
+                {
+                    path: 'linkedin-alt-logo.svg',
+                    date_added: '2026/12/8',
+                    version: '0.9.3'
+                }
+            ]
+        }
+    ]
+}

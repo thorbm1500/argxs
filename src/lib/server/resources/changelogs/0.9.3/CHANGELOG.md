@@ -9,3 +9,5 @@
   - **[New]** Moen
   - **[New]** Adlibris
   - **[New]** Patreon
+  - LinkedIn
+    - **[New]** New Variations
