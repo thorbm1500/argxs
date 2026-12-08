@@ -8,3 +8,4 @@
 - **x New Icons**
   - **[New]** Moen
   - **[New]** Adlibris
+  - **[New]** Patreon
